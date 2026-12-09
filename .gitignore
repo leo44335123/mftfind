@@ -1,0 +1,12 @@
+# Rust build artifacts
+/target/
+
+# Local runtime index caches (large, machine-specific)
+*.idx
+*.ent
+*.tmp
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.swp
