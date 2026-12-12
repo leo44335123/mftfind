@@ -10,3 +10,6 @@
 .DS_Store
 Thumbs.db
 *.swp
+
+# Release packages (uploaded as GitHub Release assets)
+/dist/
